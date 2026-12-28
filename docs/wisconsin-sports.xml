@@ -4,7 +4,7 @@
 <title>Wisconsin Sports (Core Teams)</title>
 <link>https://www.espn.com/</link>
 <description>Packers, Bucks, Brewers scores + UW Badgers scores and news.</description>
-<lastBuildDate>Mon, 28 Dec 2026 03:03:44 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 11:25:39 +0000</lastBuildDate>
 <item>
 <title>Brewers News: Here are the breakout prospects of the year -- one for each team</title>
 <link>https://www.mlb.com/brewers/news/one-breakout-prospect-from-each-mlb-club-2026</link>
@@ -499,6 +499,13 @@
 <description><![CDATA[<img alt="Eugene Hilton Jr." src="https://uwbadgers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/7/BACC4DD8-3560-41E4-B835-58F2755509F3.jpeg" /><br /><br />The Badgers take on the Boilermakers in West Lafayette]]></description>
 </item>
 <item>
+<title>Brewers News: Brewers’ Top 5 third basemen: McCalvy&#x27;s take</title>
+<link>https://www.mlb.com/brewers/news/brewers-third-basemen-all-time-ranking</link>
+<guid isPermaLink='false'>5b245208f8a41e8fa5c3746e4e1585c3d6bffd3b</guid>
+<pubDate>Wed, 11 Nov 2026 01:18:00 +0000</pubDate>
+<description><![CDATA[Brewers’ Top 5 third basemen: McCalvy's take]]></description>
+</item>
+<item>
 <title>Brewers News: Best Brewers first basemen of all time</title>
 <link>https://www.mlb.com/brewers/news/brewers-first-baseman-all-time-ranking</link>
 <guid isPermaLink='false'>7c9fc96cb5ec109c90b2a62f88253c5102b5ce71</guid>
@@ -532,13 +539,6 @@
 <guid isPermaLink='false'>c302050403053527b609d252728c8afc5d8d6b57</guid>
 <pubDate>Tue, 25 Nov 2025 17:36:28 +0000</pubDate>
 <description><![CDATA[Solve today's Brewers trivia puzzle]]></description>
-</item>
-<item>
-<title>Brewers News: Brewers&#x27; all-time retired numbers</title>
-<link>https://www.mlb.com/brewers/news/brewers-retired-numbers-c300318334</link>
-<guid isPermaLink='false'>b55c3418b728654361580fd7622b9f2b829ca873</guid>
-<pubDate>Wed, 01 Dec 2021 18:31:00 +0000</pubDate>
-<description><![CDATA[Brewers' all-time retired numbers]]></description>
 </item>
 </channel>
 </rss>
